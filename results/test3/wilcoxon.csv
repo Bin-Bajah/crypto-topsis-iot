@@ -1,0 +1,7 @@
+test,statistic,p_raw,rank_biserial,nonzero_pairs,p_holm,significant_0.05
+A: ng MCC random vs grouped,27.0,0.063720703125,0.55,15,0.2548828125,False
+A: light MCC random vs grouped,124.0,0.312333345413208,0.23692307692307693,25,0.937000036239624,False
+A: balanced MCC random vs grouped,127.0,0.3525196313858032,0.21846153846153846,25,0.937000036239624,False
+A: heavy MCC random vs grouped,21.0,0.3203125,0.36363636363636365,11,0.937000036239624,False
+B: non-AEAD Ng vs balanced (grouped),0.0,5.960464477539063e-08,1.0,25,3.5762786865234375e-07,True
+C: MCC Ng vs balanced (grouped),0.0,5.960464477539063e-08,1.0,25,3.5762786865234375e-07,True

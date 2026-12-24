@@ -1,0 +1,1 @@
+{"label_set": "heavy", "protocol": "grouped", "seed": 4, "fold": 5, "accuracy": 1.0, "macro_f1": 1.0, "weighted_f1": 1.0, "mcc": 1.0, "non_aead_pct": 0.0, "train_s": 7.222102165222168, "predict_s": 0.3032345771789551, "classes": ["Ascon128", "Ascon128a", "ChaCha20-Poly1305", "Infeasible"], "confusion": [[2040, 0, 0, 0], [0, 3020, 0, 0], [0, 0, 37300, 0], [0, 0, 0, 32280]]}
